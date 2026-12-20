@@ -25,12 +25,11 @@ pipeline {
             }
         }
 
-        stage('4. Push Image to Registry') {
-            steps {
-                bat '"C:/Users/HP/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}'
-               
-            }
-        }
+      stage('4. Push Image to Registry') {
+    steps {
+        bat '"C:/Users/HP/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" push localhost:5000/abh-app:1'
+    }
+}
     }
 
     post {
